@@ -18,6 +18,8 @@ We build software where protection is part of the system, not an option you have
 
 <a href="https://github.com/Padlock-EncryptLock/padlock"><img alt="Open Padlock" src="https://img.shields.io/badge/Open_Padlock-00c853?style=for-the-badge"></a> <a href="https://padlock-encryption.pages.dev"><img alt="Website" src="https://img.shields.io/badge/Website-161b22?style=for-the-badge"></a>
 
+**Follow Padlock:** <a href="https://padlock-encryption.pages.dev">🌐 Website</a> · <a href="https://www.youtube.com/@Padlock_Encrypt">▶️ YouTube</a> · <a href="https://x.com/Padlock_Encrypt">✖️ X</a> · <a href="https://www.instagram.com/padlock_encryption/">📸 Instagram</a> · <a href="mailto:padlockapp@proton.me">✉️ Email</a>
+
 ## <img src="https://raw.githubusercontent.com/Padlock-EncryptLock/.github/main/profile/encryptlock.png" width="48" align="center" alt=""> EncryptLock
 
 **A blockchain where ordinary computers run the network and earn LOCK.** Windows and Android.
@@ -31,3 +33,5 @@ We build software where protection is part of the system, not an option you have
 - **40,000,000 LOCK, never more.**
 
 <a href="https://github.com/Padlock-EncryptLock/encryptlock-downloads"><img alt="Open EncryptLock" src="https://img.shields.io/badge/Open_EncryptLock-00c853?style=for-the-badge"></a> <a href="https://encryptlock.pages.dev"><img alt="Website" src="https://img.shields.io/badge/Website-161b22?style=for-the-badge"></a>
+
+**Follow EncryptLock:** <a href="https://encryptlock.pages.dev">🌐 Website</a> · <a href="https://www.youtube.com/@ENCRYPTLOCK">▶️ YouTube</a> · <a href="https://x.com/Encryptlock">✖️ X</a> · <a href="https://www.instagram.com/encryptlock.official/">📸 Instagram</a> · <a href="https://discord.gg/hAXgTgTT7K">💬 Discord</a> · <a href="mailto:encryptlockoficial@proton.me">✉️ Email</a>
